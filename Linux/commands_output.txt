@@ -1,0 +1,54 @@
+total 84
+drwxr-x--- 10 divyanshi divyanshi  4096 Dec  3 13:37 .
+drwxr-xr-x  3 root      root       4096 Oct  8 19:06 ..
+-rw-------  1 divyanshi divyanshi 15407 Nov 29 19:04 .bash_history
+-rw-r--r--  1 divyanshi divyanshi   220 Oct  8 19:06 .bash_logout
+-rw-r--r--  1 divyanshi divyanshi  3771 Oct  8 19:06 .bashrc
+drwxr-x---  4 divyanshi divyanshi  4096 Oct  8 19:10 .cache
+drwxr-x---  4 divyanshi divyanshi  4096 Oct 30 08:32 .config
+-rw-r--r--  1 divyanshi divyanshi    93 Nov 21 11:39 .gitconfig
+-rw-------  1 divyanshi divyanshi    20 Nov 21 18:01 .lesshst
+drwx------  3 divyanshi divyanshi  4096 Oct  9 07:38 .local
+-rw-rw-r--  1 divyanshi divyanshi     0 Dec  3 13:34 .motd_shown
+-rw-r--r--  1 divyanshi divyanshi   807 Oct  8 19:06 .profile
+drwxr-xr-x  4 divyanshi divyanshi  4096 Dec  3 13:38 DeveloperPortfolio
+drwxr-xr-x  7 divyanshi divyanshi  4096 Oct 30 18:00 Downloads
+drwxr-xr-x  2 divyanshi divyanshi  4096 Oct 30 17:15 cse103_backups
+drwxr-xr-x  4 divyanshi divyanshi  4096 Nov 21 11:29 cse103_lab
+drwxr-xr-x  3 divyanshi divyanshi  4096 Nov 29 17:39 developer-portfolio
+-rw-r--r--  1 divyanshi divyanshi    17 Oct 23 08:22 hello
+-rwxrwxrwx  1 divyanshi divyanshi   147 Oct 23 08:44 hello.sh
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.4  24504 14648 ?        Ss   13:34   0:02 /usr/lib/systemd/systemd --system --deserialize=35
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  13:34   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   13:34   0:00 init-watcher
+root           8  0.0  0.0   3820  2292 hvc0     Sl+  13:34   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          48  0.0  0.5  50672 18508 ?        S<s  13:34   0:00 /usr/lib/systemd/systemd-journald
+systemd+      80  0.0  0.3  22416 14420 ?        Ss   13:34   0:00 /usr/lib/systemd/systemd-resolved
+root          87  0.0  0.3  34820 12116 ?        Ss   13:34   0:00 /usr/lib/systemd/systemd-udevd
+root         133  0.0  0.0   2888  1948 ?        Ss   13:34   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         138  0.0  0.0   4472  2996 ?        Ss   13:34   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.8G     0  1.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.8G  4.0K  1.8G   1% /mnt/wsl
+drivers         204G  113G   91G  56% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            1.8G   36K  1.8G   1% /mnt/wslg
+none            1.8G     0  1.8G   0% /usr/lib/wsl/lib
+rootfs          1.8G  3.4M  1.8G   1% /init
+none            1.8G  560K  1.8G   1% /run
+none            1.8G     0  1.8G   0% /run/lock
+none            1.8G     0  1.8G   0% /run/shm
+none            1.8G  104K  1.8G   1% /mnt/wslg/versions.txt
+none            1.8G  104K  1.8G   1% /mnt/wslg/doc
+C:\             204G  113G   91G  56% /mnt/c
+D:\             245G  191M  244G   1% /mnt/d
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.8G     0  1.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           358M   12K  358M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       482Mi       2.9Gi       4.2Mi       233Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
