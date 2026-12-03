@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divyanshi Pal | Developer Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f6fa;
+            color: #202433;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #cbd5e1;
+        }
+
+        nav {
+            background: #ffffff;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: #172554;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #2563eb;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 35px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #172554;
+            margin-bottom: 18px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #e0e7ff;
+            color: #172554;
+            padding: 8px 16px;
+            border-radius: 20px;
+        }
+
+        .project-card {
+            border: 1px solid #e2e8f0;
+            padding: 22px;
+            border-radius: 10px;
+        }
+
+        .project-card a,
+        #contact a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            section {
+                margin: 20px 12px;
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Divyanshi Pal</h1>
+        <p>B.Tech CSE (AI/ML) | K.R. Mangalam University</p>
+        <p>Batch: 2026 – 2030</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a first-year B.Tech Computer Science student
+            specialising in Artificial Intelligence and Machine Learning
+            at K.R. Mangalam University. I am interested in software
+            development and enjoy learning new technologies through
+            practical projects.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <span>Python</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Linux</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Shell Scripting</span>
+            <span>REST APIs</span>
+            <span>VS Code</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-card">
+            <h3>DeveloperPortfolio</h3>
+
+            <p>
+                A structured developer portfolio showcasing Linux
+                documentation, shell scripting automation, REST API
+                interaction and GitHub workflow.
+            </p>
+
+            <a href="https://github.com/divyanshi777-coder/DeveloperPortfolio"
+               target="_blank">
+                View Project on GitHub
+            </a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/divyanshi777-coder" target="_blank">
+                Visit my GitHub
+            </a>
+        </p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/divyanshi-pal-164b37430/" target="_blank">
+                Connect with me
+            </a>
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Divyanshi Pal | Developer Portfolio</p>
+    </footer>
+
+</body>
+</html>
